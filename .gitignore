@@ -1,0 +1,6 @@
+train-state.json
+train-state-eq.json
+strategy-eq.json
+strategy-eq-grafted.json
+node_modules/
+*.log
